@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app id="WebApp_ID" version="2.4"
+         xmlns="http://java.sun.com/xml/ns/j2ee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://java.sun.com/xml/ns/j2ee
+         http://java.sun.com/xml/ns/j2ee/web-app_2_4.xsd">
+
+    <display-name>TP02_Servlet</display-name>
+
+    <servlet>
+        <servlet-name>SimpleServlet</servlet-name>
+        <servlet-class>SimpleServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>SimpleServlet</servlet-name>
+        <url-pattern>/SimpleServlet</url-pattern>
+    </servlet-mapping>
+<context-param>
+<description>Nom du webmaster</description>
+<param-name>webmaster</param-name>
+<param-value>ihssane</param-value>
+</context-param>
+<context-param>
+<description>Email du webmaster</description>
+<param-name>email</param-name>
+<param-value>oukhssaneoukhssane@gmail.com</param-value></context-param>
+<servlet><servlet-name>ContextServlet</servlet-name>
+<servlet-class>ContextServlet</servlet-class></servlet>
+<servlet-mapping><servlet-name>ContextServlet</servlet-name>
+<url-pattern>/ContextServlet</url-pattern></servlet-mapping>
+ 
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+
+</web-app>
